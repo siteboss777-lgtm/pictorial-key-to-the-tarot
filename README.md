@@ -33,6 +33,8 @@ Arthur Edward Waite's *The Pictorial Key to the Tarot* (1910) is the book writte
 
 The book is in the public domain. This dataset is released under **CC0 1.0**: use it for anything, no attribution required.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24793391.svg)](https://doi.org/10.5281/zenodo.24793391)
+
 ## Why
 
 Most card meanings repeated online and in deck booklets go back to this book, usually shortened, softened or mixed with later ideas. A structured copy makes it easy to check what Waite actually wrote for a card, to compare modern meanings against him, or to study the book itself: how often a card means a dark or fair person, money, marriage or loss.
@@ -126,6 +128,21 @@ The wording is not corrected or modernised: spellings such as *shew* and *connex
 
 - [Miller's Ten Thousand Dreams Interpreted (1901), structured](https://huggingface.co/datasets/npobognik/miller-dream-dictionary), a companion dataset from the same period.
 - Modern meanings of all 78 cards on [Mystika](https://mystika.today/tarot/card-meanings/) ([in Spanish](https://mystika.today/es/tarot/significado-de-las-cartas/)).
+
+## Citation
+
+Archived on Zenodo: [10.5281/zenodo.24793391](https://doi.org/10.5281/zenodo.24793391) (all versions; v1.0 is [10.5281/zenodo.24793392](https://doi.org/10.5281/zenodo.24793392)).
+
+```bibtex
+@dataset{pictorial_key_to_the_tarot_structured,
+  title     = {Waite's The Pictorial Key to the Tarot (1910), structured},
+  author    = {{Mystika}},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24793391},
+  url       = {https://doi.org/10.5281/zenodo.24793391}
+}
+```
 
 ## License
 
