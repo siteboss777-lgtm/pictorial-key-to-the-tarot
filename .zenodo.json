@@ -1,0 +1,17 @@
+{
+  "title": "Waite's The Pictorial Key to the Tarot (1910), structured",
+  "upload_type": "dataset",
+  "description": "<p>Arthur Edward Waite's <em>The Pictorial Key to the Tarot</em> (1910), the book written to accompany the deck he designed with Pamela Colman Smith, turned into structured data: all 78 cards with Waite's description of each picture and his divinatory meanings, upright and reversed; his additional meanings of the 56 minor cards; his table of what repeated cards mean in a reading (84 rows); and the ten positions of his Celtic Cross spread. About 11,000 words, JSONL and CSV, with the build script (Python standard library only).</p><p>The wording is kept as printed. It is a 1910 fortune-telling text, not research; limitations are documented in the README.</p><p>The original text is in the public domain; the structuring, cleaning and script are released under CC0 1.0.</p>",
+  "creators": [{ "name": "Mystika" }],
+  "license": "cc0-1.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["tarot", "tarot cards", "divination", "folklore", "historical text", "public domain", "20th century"],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}

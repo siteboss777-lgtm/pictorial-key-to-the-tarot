@@ -1,0 +1,85 @@
+rank,count,position,meaning
+King,4,upright,great honour
+King,3,upright,consultation
+King,2,upright,minor counsel
+Queen,4,upright,great debate
+Queen,3,upright,deception by women
+Queen,2,upright,sincere friends
+Knight,4,upright,serious matters
+Knight,3,upright,lively debate
+Knight,2,upright,intimacy
+Page,4,upright,dangerous illness
+Page,3,upright,dispute
+Page,2,upright,disquiet
+Ten,4,upright,condemnation
+Ten,3,upright,new condition
+Ten,2,upright,change
+Nine,4,upright,a good friend
+Nine,3,upright,success
+Nine,2,upright,receipt
+Eight,4,upright,reverse
+Eight,3,upright,marriage
+Eight,2,upright,new knowledge
+Seven,4,upright,intrigue
+Seven,3,upright,infirmity
+Seven,2,upright,news
+Six,4,upright,abundance
+Six,3,upright,success
+Six,2,upright,irritability
+Five,4,upright,regularity
+Five,3,upright,determination
+Five,2,upright,vigils
+Four,4,upright,journey near at hand
+Four,3,upright,a subject of reflection
+Four,2,upright,insomnia
+Three,4,upright,progress
+Three,3,upright,unity
+Three,2,upright,calm
+Two,4,upright,contention
+Two,3,upright,security
+Two,2,upright,accord
+Ace,4,upright,favourable chance
+Ace,3,upright,small success
+Ace,2,upright,trickery
+King,4,reversed,celerity
+King,3,reversed,commerce
+King,2,reversed,projects
+Queen,4,reversed,bad company
+Queen,3,reversed,gluttony
+Queen,2,reversed,work
+Knight,4,reversed,alliance
+Knight,3,reversed,"a duel, or personal encounter"
+Knight,2,reversed,susceptibility
+Page,4,reversed,privation
+Page,3,reversed,idleness
+Page,2,reversed,society
+Ten,4,reversed,"event, happening"
+Ten,3,reversed,disappointment
+Ten,2,reversed,expectation justified
+Nine,4,reversed,usury
+Nine,3,reversed,imprudence
+Nine,2,reversed,a small profit
+Eight,4,reversed,error
+Eight,3,reversed,a spectacle
+Eight,2,reversed,misfortune
+Seven,4,reversed,quarrellers
+Seven,3,reversed,joy
+Seven,2,reversed,women of no repute
+Six,4,reversed,care
+Six,3,reversed,satisfaction
+Six,2,reversed,downfall
+Five,4,reversed,order
+Five,3,reversed,hesitation
+Five,2,reversed,reverse
+Four,4,reversed,walks abroad
+Four,3,reversed,disquiet
+Four,2,reversed,dispute
+Three,4,reversed,great success
+Three,3,reversed,serenity
+Three,2,reversed,safety
+Two,4,reversed,reconciliation
+Two,3,reversed,apprehension
+Two,2,reversed,mistrust
+Ace,4,reversed,dishonour
+Ace,3,reversed,debauchery
+Ace,2,reversed,enemies
