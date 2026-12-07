@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pictorial-key-to-the-tarot"
+version = "1.0.0"
+description = "A. E. Waite's The Pictorial Key to the Tarot (1910) as data: 78 cards with upright and reversed meanings, rules for repeated cards, the Celtic Cross spread."
+readme = "README.md"
+license = "CC0-1.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Mystika" }]
+keywords = ["tarot", "tarot-cards", "rider-waite", "waite", "divination", "dataset", "public-domain"]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+  "Topic :: Text Processing :: General",
+]
+
+[project.urls]
+Homepage = "https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot"
+Dataset = "https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot"
+DOI = "https://doi.org/10.5281/zenodo.24793391"
+"Card meanings today" = "https://mystika.today/tarot/card-meanings/"
+
+[tool.setuptools.package-data]
+pictorial_key_to_the_tarot = ["data/*.jsonl", "py.typed"]

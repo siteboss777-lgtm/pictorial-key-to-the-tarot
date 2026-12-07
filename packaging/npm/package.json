@@ -1,0 +1,14 @@
+{
+  "name": "pictorial-key-to-the-tarot",
+  "version": "1.0.0",
+  "description": "A. E. Waite's The Pictorial Key to the Tarot (1910) as data: 78 cards with upright and reversed meanings, rules for repeated cards, the Celtic Cross spread.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "data/", "LICENSE"],
+  "keywords": ["tarot", "tarot-cards", "rider-waite", "waite", "divination", "dataset", "json", "public-domain"],
+  "homepage": "https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot#readme",
+  "repository": {"type": "git", "url": "git+https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot.git", "directory": "packaging/npm"},
+  "bugs": "https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot/issues",
+  "author": "Mystika (https://mystika.today)",
+  "license": "CC0-1.0"
+}

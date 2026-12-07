@@ -1,0 +1,4 @@
+{
+  "tables": ["cards", "recurrences", "celtic_cross"],
+  "python_package": "pictorial_key_to_the_tarot"
+}
